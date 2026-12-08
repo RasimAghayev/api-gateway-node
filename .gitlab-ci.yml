@@ -1,8 +1,1 @@
-﻿stages:
-  - verify
-
-verify:
-  stage: verify
-  script:
-    - echo "Running verification for api-gateway-node"
-    - exit 0
+stages:   - verify  verify:   stage: verify   script:     - echo "Running verification for api-gateway-node"     - exit 0
