@@ -1,0 +1,7 @@
+# CODEOWNERS
+* @RasimAghayev
+/.github/ @RasimAghayev
+/README.md @RasimAghayev
+/SECURITY.md @RasimAghayev
+/.github/workflows/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
