@@ -12,10 +12,10 @@ Open an issue using the feature template with the problem, proposed solution, al
 
 ## How to Submit a Pull Request
 
-- Branch naming: `phase-<n>/<topic>`.
+- Branch naming: `<type>/<issue>-<slug>` (for example `fix/12-proxy-timeout`), where `<type>` is one of `feat fix chore docs test refactor perf ci build style security sync` (`sync/*` is used by the back-merge automation).
 - All feature/issue PRs open into `test`; promotion is `test -> preview -> main`.
 - Use Conventional Commits, one logical change per commit.
-- Run verification locally before opening a PR (for example `make verify` where a Makefile exists, otherwise the stack test command used by CI) and never use `--no-verify`.
+- Run verification locally before opening a PR (`npm install`, then `npm start` to smoke-test the gateway, plus `npm test` once a test suite exists) and never use `--no-verify`.
 - Dependabot targets `preview` (Monday 06:00 UTC).
 
 ## Review Process
