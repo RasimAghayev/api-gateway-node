@@ -6,6 +6,7 @@ version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    cooldown: { default-days: 7 }
     schedule:
       interval: "weekly"
       day: "monday"
@@ -20,6 +21,7 @@ updates:
       prefix: "ci(deps)"
   - package-ecosystem: "npm"
     directory: "/"
+    cooldown: { default-days: 7 }
     schedule:
       interval: "weekly"
       day: "monday"
